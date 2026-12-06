@@ -2,7 +2,7 @@
 date: 2026-12-06
 categories:
   - Life
-title: The Demands of Life
+title: Seeing Around Corners
 ---
 
 2026 has in fact taken its toll. I believe the goodwill experienced in life accumulates with it a debt that at some point must be repaid. I find myself incredulous at the thought that peace can be achieved with any true durability. Some things are simply out of your control. And the things that are in your control will sometimes demand of you choices that you wish you didn't have to make. That might be some of the worst kind of suffering. At least the pain that happens _to you_ can be attributed to a misalignment of the stars, cosmic retribution, the judgement of God. Others still are really a choice between a bad outcome and an even worse one.
