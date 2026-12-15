@@ -133,6 +133,7 @@ plugins:
       - Programming
       - Python
       - RV
+      - Short Stories
       - System Administration
       - System Design
     categories_pagination: true
