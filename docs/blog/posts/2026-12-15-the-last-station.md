@@ -6,6 +6,8 @@ categories:
 title: The Last Station
 ---
 
+![](https://f005.backblazeb2.com/file/landons-blog/assets/posts/2026-12-15-the-last-station/The+Last+Station_+Arctic+Aurora.png)
+
 There was nothing north of the station that belonged to man.
 
 Beyond the lake stretched an immense and unbroken country of ice, interrupted only by the occasional protrusion of black rock. The mountains, when the weather permitted their appearance, seemed less a feature of the landscape than an irregularity in the horizon.
