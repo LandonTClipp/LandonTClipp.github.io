@@ -10,6 +10,8 @@ The first indication that winter was coming to an end was a thin band of copper 
 
 He had grown quite fond of the station. There was a particular satisfaction in inhabiting a place whose continued existence could be attributed, in some small measure, to his own efforts. He knew the peculiarities of its heating system, the vibrations of its generator, and the various sounds the antenna produced as it moved against the cold. He could distinguish an ordinary mechanical adjustment from an emerging fault without leaving his bed. In the months since his arrival, the station had not experienced a single interruption of its transmission exceeding the permissible duration. He took considerable pride in this.
 
+<!-- more -->
+
 It was therefore with some displeasure that he received a communication from the mainland informing him that a second engineer would be arriving in the spring. The arrangement was temporary. Several components of the antenna required replacement, and the work could not reasonably be performed by one person.
 
 He examined the list of components and concluded that, with sufficient preparation, it probably could. He communicated this assessment to the mainland.
